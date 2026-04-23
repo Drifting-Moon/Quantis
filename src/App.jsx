@@ -133,7 +133,7 @@ function App() {
             </div>
             <div>
               <h1 className="text-2xl font-bold text-slate-100 flex items-center gap-2 tracking-tight">
-                SimuTrade
+                Quantis
               </h1>
               <p className="text-slate-400 text-sm font-medium">Historical Backtesting Engine</p>
             </div>
